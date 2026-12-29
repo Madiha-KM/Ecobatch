@@ -1,0 +1,17 @@
+id,name,category,prep_time_min,lat,lon
+HUB_GATE,LSBU Ajman Campus Hub,hub,0,25.393292,55.430936
+R01,New Launch Restaurant,burger,9,25.407875,55.438063
+R02,Al Masriya Restaurant,indian,7,25.408477,55.436614
+R03,Sindh Shahbaz Restaurant,indian,2,25.395897,55.431795
+R04,Nayaab Hyderabad Restaurant,indian,4,25.394259,55.431162
+R05,Nahdi Mandi Restaurant,indian,1,25.394647,55.429799
+R06,Al Farooj Al Shami,shawarma,1,25.395015,55.429241
+R07,Baba Fatayer Cafeteria,bakery,2,25.392571,55.429611
+R08,Bukhari Al Khaleej Restaurant,indian,3,25.394784,55.433404
+R09,Al Haiba Cafe,cafe,5,25.390158,55.433622
+R10,Koukh Al Shay,cafe,4,25.389654,55.433705
+R11,Tea Karak Cafeteria,cafe,6,25.38945,55.434761
+R12,Twins Cafe,cafe,5,25.391534,55.43571
+R13,Bawabat Al Quds Restaurant,shawarma,5,25.392587,55.43634
+R14,Ibn Al Sham Restaurant,shawarma,3,25.391885,55.437265
+R15,Mandi Alsultan Restaurant,indian,4,25.391446,55.439572
