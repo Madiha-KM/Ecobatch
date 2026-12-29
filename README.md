@@ -1,5 +1,4 @@
 # EcoBatch - Green-Delivery Batching & Campus Micro-Hub Optimizer 
-AI-powered green delivery batching and route optimization prototype for LSBU Ajman.
 
 **TECHNOVATE 2026 — TechSpark (Green AI)**  
 **Level 5 | Competition Date: 29 December 2026**  
